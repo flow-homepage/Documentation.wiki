@@ -25,4 +25,6 @@
 - Unsplash
 
 # Chrome Extension
-- Created custom Chrome Extension
+- This application will require a Chrome extension to access certain features. This is required as the extension must exist to make use of certain browser functionality, like retrieving recently closed tabs.
+
+- For the user without the extension installed, they'll simply be met with "Please Download" message inside of features that would require it. Clicking this link simply brings them to the Chrome store to download the free extension. After that, the features will become available on Flow Homepage.
